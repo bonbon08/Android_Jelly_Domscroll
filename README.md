@@ -1,5 +1,7 @@
 # JellyReels
 
+**Deutsch** | [English](README.en.md)
+
 **Deine Jellyfin-Mediathek als endloser Reels-Feed – für Android und Linux.**
 
 *English: JellyReels turns the unwatched movies and episodes on your own [Jellyfin](https://jellyfin.org/)
