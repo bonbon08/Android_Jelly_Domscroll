@@ -93,3 +93,8 @@ gelegentlich das Bild einfrieren, während der Ton weiterlief.
 ## Hinweis
 
 JellyReels ist ein unabhängiges Projekt und steht in keiner Verbindung zu Jellyfin.
+
+## Lizenz
+
+[GPL-3.0-or-later](LICENSE), © 2026 bonbon08. Die Android-App enthält ffmpeg in der GPL-Variante
+(über `ffmpeg_kit_flutter_new_https_gpl`).
