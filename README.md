@@ -37,7 +37,7 @@ Jellyfin-Server.
 
 - **Android:** Android-SDK, Gerät mit Android 7 (API 24) oder neuer
 - **Linux:** die üblichen Flutter-Pakete für Linux-Desktop, `libmpv` für die Wiedergabe, `libsecret`
-  für die gespeicherte Anmeldung und `ffmpeg` zum Teilen
+  für die gespeicherte Anmeldung, `json-glib` für das ffmpeg-Plugin und `ffmpeg` zum Teilen
 
 ```sh
 git clone https://github.com/bonbon08/Android_Jelly_Domscroll.git
@@ -96,5 +96,5 @@ JellyReels ist ein unabhängiges Projekt und steht in keiner Verbindung zu Jelly
 
 ## Lizenz
 
-[GPL-3.0-or-later](LICENSE), © 2026 bonbon08. Die Android-App enthält ffmpeg in der GPL-Variante
+[GPL-3.0-or-later](LICENSE), © 2026 bonbon08. Die fertigen Apps enthalten ffmpeg in der GPL-Variante
 (über `ffmpeg_kit_flutter_new_https_gpl`).
